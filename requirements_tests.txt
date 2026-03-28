@@ -20,7 +20,7 @@ certifi==2024.7.4
     # via
     #   httpcore
     #   httpx
-cffi==1.16.0
+cffi==2.0.0
     # via cryptography
 click==8.1.7
     # via
@@ -34,7 +34,7 @@ coverage==7.5.4
     #   coverage-p
 coverage-p==24.7.0
     # via -r requirements_tests.in
-cryptography==42.0.8
+cryptography==46.0.6
     # via secretstorage
 distlib==0.3.8
     # via virtualenv
@@ -62,7 +62,9 @@ idna==3.7
     #   httpx
     #   hyperlink
 importlib-metadata==8.0.0
-    # via keyring
+    # via
+    #   build
+    #   keyring
 incremental==22.10.0
     # via twisted
 jaraco-classes==3.4.0
@@ -132,9 +134,10 @@ trove-classifiers==2024.7.2
     # via hatchling
 twisted==24.3.0
     # via -r requirements_tests.in
-typing-extensions==4.12.2
+typing-extensions==4.15.0
     # via
     #   anyio
+    #   cryptography
     #   twisted
 userpath==1.9.2
     # via hatch
